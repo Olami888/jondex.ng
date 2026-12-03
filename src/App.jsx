@@ -1,6 +1,6 @@
 import "./App.css";
 import { BrowserRouter as Router, Routes, Route} from "react-router-dom";
-import Home from "./pages/Home";
+import Home from "./Pages/Home";
 import Portfolio from "./Pages/Portfolio";
 import About from "./Pages/About";
 import Log from "./Pages/Log";
