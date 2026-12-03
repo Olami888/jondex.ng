@@ -13,13 +13,12 @@ function App() {
     <>
       <Router>
         <Routes>
-          <Route path="/"element={<Home />} />
-          <Route path="/portfolio" element={<Portfolio />} />
-          <Route path="/about" element={<About />} />
-          <Route path="/log" element={<Log />} />
-          <Route path="/service" element={<Service />} />
-          <Route path="/profile" element={<Profile />} />
-
+          <Route path="/"element={<Home/>} />
+          <Route path="/portfolio" element={<Portfolio/>} />
+          <Route path="/about" element={<About/>} />
+          <Route path="/log" element={<Log/>} />
+          <Route path="/service" element={<Service/>} />
+          <Route path="/profile" element={<Profile/>} />
         </Routes>
       </Router>
     </>
