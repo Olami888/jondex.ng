@@ -1,0 +1,91 @@
+.home-page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+}
+
+.posts-section {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.posts-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.posts-header h1 {
+  margin: 0.25rem 0 0.5rem;
+}
+
+.posts-header p {
+  margin: 0;
+  color: #4b5563;
+}
+
+.eyebrow {
+  color: #2563eb !important;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.refresh-button {
+  flex-shrink: 0;
+  border: 0;
+  border-radius: 0.5rem;
+  padding: 0.7rem 1rem;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  font: inherit;
+}
+
+.refresh-button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.posts-list {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.post-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  padding: 1rem 1.25rem;
+  background: white;
+}
+
+.post-card h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.1rem;
+  text-transform: capitalize;
+}
+
+.post-card p {
+  margin: 0;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+.error-message {
+  display: grid;
+  justify-items: start;
+  gap: 0.5rem;
+  color: #b91c1c;
+}
+
+@media (max-width: 600px) {
+  .posts-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

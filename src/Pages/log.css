@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.log-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+   
+    
+}
+
+.log-page input {
+   width: 200px;
+   height: 30px;
+   margin-bottom: 10px;
+   border: 1px solid black;
+   border-radius: 5px;
+   
+}
+
+.log-page button {
+   width: 100px;
+   height: 30px;
+   background-color: black;
+   color: white;
+   border: none;
+   border-radius: 5px;
+   cursor: pointer;
+}
+
+.log-form{
+    width: 40%;
+    height: 250px;
+    background-color: #3e3737;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+   
+    
+    
+}
